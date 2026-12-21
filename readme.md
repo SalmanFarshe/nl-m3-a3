@@ -84,8 +84,6 @@
 You can view the interactive ERD diagram using the link below:
 - **Viewable ERD Link:** [EventHive ERD (diagrams.net)](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=eventhive&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1VemqcZ-ONo8o8VvsQYziOJ_Ox6gF_I1p%26export%3Ddownload)
 
-*(Note: If you also export the diagram as `erd.png` and place it in the root folder, you can embed it directly here using `![EventHive ERD](./erd.png)`.)*
-
 ---
 
 ## SQL Queries Explanation (`queries.sql`)
